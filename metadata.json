@@ -1,0 +1,7 @@
+{
+  "name": "JPVano - Rede Social Moderna",
+  "description": "Uma rede social leve e escalável inspirada no Instagram, com feed inteligente, stories e foco em performance mobile.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
